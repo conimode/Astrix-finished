@@ -1,0 +1,118 @@
+<html>
+    <head>
+        <title>CONTACT US</title> 
+        <link rel="stylesheet" href="home.css">
+        <header> 
+            <nav> 
+                <a href="home.html"> HOME </a> |
+                <a href="about.html"> ABOUT US</a> | 
+                <a href="gallery.html"> GALLERY </a> |
+                <a href="services.html"> SERVICES </a> | 
+                
+            </nav>
+        </header>
+
+        <style>
+        
+        h1{
+                color:#490696;
+                font-size: 50px;
+                text-align: center;
+                margin-bottom: 0 ;
+                font-family:'Courier New', Courier, monospace;
+            }
+            p{
+                font-size: 17px;
+                text-align:center;
+                margin-top: 0;
+                color: #8c6cb1;
+            }
+            form {
+    text-align: center;
+    margin: 50px auto;
+}
+
+input, textarea {
+    padding: 12px;
+    width: 300px;
+    background-color: #1b1029;
+    color: white;
+    border: 1px solid #8c2cff;
+    border-radius: 8px;
+}
+
+button {
+    padding: 12px 25px;
+    background-color: #490696;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.contact-info {
+    text-align: center;
+    color: #c9a8ed;
+    margin: 30px;
+}
+
+.contact-info p {
+    margin: 12px;
+}
+header {
+    background-color: rgba(37, 5, 77, 0.75);
+    padding: 12px 20px;
+    width: 70%;
+    margin: 25px auto;
+    border-radius: 15px;
+    border: 1px solid #6f3ca8;
+    box-shadow: 0 0 20px rgba(140, 44, 255, 0.25);
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+nav a {
+    color: #c9a8ed;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+    text-shadow: 0 0 5px #8c2cff,
+                 0 0 15px #8c2cff;
+}         
+            </style>
+    </head>
+    <body>
+        <h1>CONTACT US</h1>
+        <p>Feel free to reach out to us!</p>
+        <br> <hr>
+        <form onsubmit="alert('Thank you for contacting ASTRIX!'); return false;">
+
+    <input type="text" placeholder="Your Name" required>
+    <br><br>
+
+    <input type="email" placeholder="Your Email" required>
+    <br><br>
+
+    <textarea placeholder="Your Message" required></textarea>
+    <br><br>
+
+    <button type="submit">Send Message</button>
+
+</form>
+        
+<div class="contact-info">
+    <h2>Connect With Us</h2>
+
+    <p>Email: astrix@example.com</p>
+    <p>Instagram: @astrix.space</p>
+    <p>Phone: +92 XXX XXXXXXX</p>
+</div>
+    </body>
+</html>
